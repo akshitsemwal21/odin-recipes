@@ -54,6 +54,14 @@ div#onerecipes {
 div .AlooDaal {
     font-size: 20px;
 }
+
+ .daal {
+    text-align: center;
+}
+img {
+    content: right;
+    margin: 0 auto;
+}
 div h1{
     font-family: "poppins" , sans-serif;
     font-weight: 700;
