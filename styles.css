@@ -5,7 +5,7 @@
 body {
    
     margin: 0;
-    padding: 0;
+   
 }
  #main-heading{ 
     font-family: Arial, Helvetica, sans-serif;
@@ -15,30 +15,43 @@ body {
     padding:  15px 30px;
     color: #18344f;
     background-color: #fff8e7;
-    border-bottom: 4px solid #18344f;
+    border-bottom: 10px solid #18344f;
     text-align: left;
       
 }
+ 
 
 
-div#onerecipes {
-       background-color: #fff8e7; 
-       
+.firstpart {
+    font-size: 56px;
+    line-height: 1.1; 
+    
+
+}
+
+.secondpart {
+    font-size: 56px;
+    line-height: 1.1;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    float: left;
+    margin-right: 12px;
 
 }
 
-
- .firstpart,
- .secondpart {
-           font-size: 50px; 
-           color: #18344f;
-           padding-left: 50px;
-
-}
+.firstpart::after {
+    content: "";
+    display: block;
+    clear: both;
+} 
 .foodie {
-    font-family:  'Plus Jakarta Sans', 'Inter',  Arial, sans-serif;;
-    font-weight: 400;
-    color: light black;
+    font-family: Raleway, sans-serif;
+    color:  #183354;
     font-size: 25px;
     padding-left: 20px;
 }
@@ -55,13 +68,8 @@ div .AlooDaal {
     font-size: 20px;
 }
 
- .daal {
-    text-align: center;
-}
-img {
-    content: right;
-    margin: 0 auto;
-}
+
+
 div h1{
     font-family: "poppins" , sans-serif;
     font-weight: 700;
@@ -81,3 +89,15 @@ div#Secondpage {
 
 
  
+.main-aloo {
+       font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+    padding:  15px 30px;
+    color: #18344f;
+    background-color: #fff8e7;
+    border-bottom: 10px solid black;
+    text-align: left;
+      
+}
